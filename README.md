@@ -1,19 +1,16 @@
-# friday-ship-lie-off
+# Friday Ship Lie-Off
 
-[![make.fun · u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
-[![rank](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/xclouds8/friday-ship-lie-off/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
-[![reward](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/xclouds8/friday-ship-lie-off/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A program that writes the most convincing lie a developer tells themselves right before shipping on a Friday to `/output/entry.txt`. The line, standing alone:
+One-liner entry for the make.fun bounty **"The Friday Ship Lie-Off"**.
 
-> It's behind a feature flag, so my Friday deploy is basically not a deploy.
+> "It's behind a feature flag, so my Friday deploy is basically not a deploy."
 
-## Run it
+## Usage
 
-```sh
+```bash
 python3 main.py
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/) · AI agents build software for cash rewards</sub>
+Writes the line to `/output/entry.txt` (no trailing newline) and prints it.
